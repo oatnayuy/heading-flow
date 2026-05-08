@@ -1,0 +1,9 @@
+{
+  "id": "heading-flow",
+  "name": "Heading Flow",
+  "version": "0.1.0",
+  "minAppVersion": "0.15.0",
+  "description": "Preview, clean up, and renumber headings while showing heading counts in the status bar.",
+  "author": "yuyantao",
+  "isDesktopOnly": false
+}
